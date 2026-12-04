@@ -1,0 +1,409 @@
+/* ===== Page ===== */
+.story {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 5rem;
+}
+
+.story-header h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2.4rem;
+  line-height: 1.15;
+}
+
+.lede {
+  max-width: 62ch;
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.story-section {
+  margin-top: 3.5rem;
+  scroll-margin-top: 1rem;   /* a little space above the map when a bar scrolls to it */
+}
+
+.story-section h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.5rem;
+}
+
+.section-note {
+  max-width: 62ch;
+  margin: 0 0 1.25rem;
+}
+
+/* ===== Headline numbers ===== */
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  padding: 1.75rem 0;
+  border-top: 2px solid var(--ia-navy);
+  border-bottom: 1px solid var(--pale-blue);
+}
+
+.number {
+  display: flex;
+  flex-direction: column;
+}
+
+.figure {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ia-navy);
+}
+
+.figure-label {
+  margin-top: 0.4rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.figure-note {
+  font-size: 0.9rem;
+  color: var(--ia-black);
+}
+
+/* ===== Bar chart ===== */
+.level-bars {
+  display: block;
+  overflow: visible;
+  font-family: inherit;
+}
+
+.level-row {
+  cursor: pointer;
+}
+
+.row-hit {
+  fill: transparent;
+}
+
+.level-bar {
+  fill: var(--ia-navy);
+  transition: fill 0.15s;
+}
+
+.level-row:hover .level-bar,
+.level-row.selected .level-bar {
+  fill: var(--ia-teal);
+}
+
+.level-row.selected .level-label {
+  font-weight: 700;
+}
+
+.level-row:focus {
+  outline: none;
+}
+
+.level-row:focus-visible .row-hit {
+  stroke: var(--ia-teal);
+  stroke-width: 2;
+}
+
+.level-label,
+.level-value {
+  font-size: 15px;
+  fill: var(--ia-black);
+}
+
+.level-value {
+  font-weight: 700;
+}
+
+.baseline {
+  stroke: #c8c8c8;
+}
+
+/* ===== Map view buttons ===== */
+.view-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 1rem 0 1.25rem;
+}
+
+.view-toggle button {
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--ia-navy);
+  background: var(--white);
+  border: 1px solid var(--ia-navy);
+  border-left-width: 0;
+  cursor: pointer;
+}
+
+.view-toggle button:first-child {
+  border-left-width: 1px;
+  border-radius: 4px 0 0 4px;
+}
+
+.view-toggle button:last-child {
+  border-radius: 0 4px 4px 0;
+}
+
+.view-toggle button[aria-pressed="true"] {
+  color: var(--white);
+  background: var(--ia-navy);
+}
+
+.view-toggle button:focus-visible,
+.assessment-list summary:focus-visible {
+  outline: 3px solid var(--ia-teal);
+  outline-offset: 2px;
+}
+
+/* ===== Map ===== */
+/* The box useDimensions measures. aspect-ratio gives it the map's shape,
+   so its height follows its width. */
+.map-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 975 / 610;
+}
+
+.map {
+  display: block;
+}
+
+.land {
+  fill: #e8edf0;
+}
+
+.borders {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 0.8;
+  pointer-events: none;
+}
+
+/* Assessed places fade in and out as the view changes */
+.mark {
+  fill: #3f8fb8;
+  stroke: #3f8fb8;        /* a thin outline in the same color hides hairline gaps between counties */
+  stroke-width: 0.6;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.mark.off {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mark.region {
+  stroke: var(--white);
+  stroke-width: 1.5;
+}
+
+.mark.ring {
+  fill: transparent;
+  stroke: var(--ia-navy);
+  stroke-width: 2;
+}
+
+.mark.city {
+  fill: var(--ia-navy);
+  stroke: var(--white);
+  stroke-width: 1.5;
+}
+
+.highlight {
+  fill: none;
+  stroke: var(--ia-black);
+  stroke-width: 2;
+  pointer-events: none;
+}
+
+/* ===== Legend ===== */
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.map-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.key {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+}
+
+.key-area {
+  background: #3f8fb8;
+  border-radius: 2px;
+}
+
+.key-city {
+  background: var(--ia-navy);
+  border-radius: 50%;
+}
+
+/* ===== Tooltip (wide screens) and readout (narrow screens) ===== */
+.map-tooltip {
+  position: absolute;
+  z-index: 2;
+  width: 250px;
+  padding: 0.65rem 0.8rem;
+  background: var(--white);
+  border: 1px solid var(--pale-blue);
+  border-radius: 4px;
+  box-shadow: 0 4px 14px rgba(25, 49, 78, 0.15);
+  font-size: 0.88rem;
+  pointer-events: none;
+}
+
+.map-readout {
+  min-height: 3.5rem;
+  margin-top: 0.75rem;
+  padding: 0.65rem 0.8rem;
+  background: #f4f6fa;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.detail-place {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--ia-navy);
+}
+
+.detail-list {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.hint {
+  font-style: italic;
+}
+
+.tooltip-hint {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--ia-teal);
+}
+
+.detail-list li + li {
+  margin-top: 0.2rem;
+}
+
+.map-readout a,
+.assessment-list a {
+  font-weight: 600;
+  color: var(--ia-teal);
+  white-space: nowrap;
+}
+
+.map-readout a:focus-visible,
+.assessment-list a:focus-visible {
+  outline: 3px solid var(--ia-teal);
+  outline-offset: 2px;
+}
+
+/* ===== Full list ===== */
+.assessment-list {
+  margin-top: 2rem;
+  border-top: 1px solid var(--pale-blue);
+  border-bottom: 1px solid var(--pale-blue);
+}
+
+.assessment-list summary {
+  padding: 0.9rem 0;
+  font-weight: 700;
+  color: var(--ia-navy);
+  cursor: pointer;
+}
+
+.list-group {
+  margin-bottom: 1.25rem;
+}
+
+.list-group h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.list-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.list-group li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #eef1f4;
+  break-inside: avoid;
+}
+
+.list-meta {
+  display: flex;
+  gap: 0.9rem;
+  white-space: nowrap;
+}
+
+.list-when {
+  min-width: 5.5rem;
+  text-align: right;
+}
+
+/* ===== Reduced motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  .mark,
+  .level-bar {
+    transition: none;
+  }
+}
+
+/* ===== Phones ===== */
+@media (max-width: 600px) {
+  .story {
+    padding: 2rem 1rem 4rem;
+  }
+
+  .story-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .lede {
+    font-size: 1.05rem;
+  }
+
+  .numbers {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .figure {
+    font-size: 2.75rem;
+  }
+
+  .view-toggle button {
+    flex: 1;
+    padding: 0.5rem 0.25rem;
+    font-size: 0.85rem;
+  }
+
+  .list-group ul {
+    columns: 1;
+  }
+}

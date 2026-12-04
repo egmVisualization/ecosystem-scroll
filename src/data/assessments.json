@@ -1,0 +1,281 @@
+[
+  {
+    "id": "E01",
+    "level": "County",
+    "area": "Yolo",
+    "year": 2025,
+    "status": "Complete",
+    "client": "Davis Media Access",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/IA_Yolo_County_News_and_Information_Ecosystem_Report_092525.pdf"
+  },
+  {
+    "id": "E02",
+    "level": "City",
+    "area": "Fresno",
+    "year": 2021,
+    "status": "Complete",
+    "client": "Internews Network",
+    "reportUrl": null
+  },
+  {
+    "id": "E03",
+    "level": "City",
+    "area": "Fort Worth",
+    "year": 2019,
+    "status": "Complete",
+    "client": "News Revenue Hub",
+    "reportUrl": null
+  },
+  {
+    "id": "E04",
+    "level": "City",
+    "area": "Miami",
+    "year": 2020,
+    "status": "Complete",
+    "client": "News Revenue Hub",
+    "reportUrl": null
+  },
+  {
+    "id": "E05",
+    "level": "County",
+    "area": "Miami-Dade",
+    "year": 2026,
+    "status": "Complete",
+    "client": "The Miami Foundation",
+    "reportUrl": null
+  },
+  {
+    "id": "E06",
+    "level": "State",
+    "area": "Vermont",
+    "year": 2026,
+    "status": "Complete",
+    "client": "Vermont Community Foundation",
+    "reportUrl": null
+  },
+  {
+    "id": "E07",
+    "level": "State",
+    "area": "Washington",
+    "year": 2027,
+    "status": "In progress",
+    "client": "Washington News Fund",
+    "reportUrl": null
+  },
+  {
+    "id": "E08",
+    "level": "State",
+    "area": "Wyoming",
+    "year": 2025,
+    "status": "Complete",
+    "client": "Wyoming Community Foundation",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/673fa7fe8783ca5ff199ba87/1732225050135/Ecosystem_Wyoming"
+  },
+  {
+    "id": "E09",
+    "level": "City",
+    "area": "Chicago",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716be61408957686e7fd8ab/1729543788656/Ecosystem_Chicago2024"
+  },
+  {
+    "id": "E10",
+    "level": "State",
+    "area": "Colorado",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716be7c36f942652afb1eee/1729543817109/Ecosystem_Colorado2024"
+  },
+  {
+    "id": "E11",
+    "level": "State",
+    "area": "Arizona",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716be46a7077b2e46a9798b/1729543763381/Ecosystem_Arizona2024"
+  },
+  {
+    "id": "E12",
+    "level": "State",
+    "area": "Georgia",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": null
+  },
+  {
+    "id": "E13",
+    "level": "State",
+    "area": "Michigan",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716beb6dd4d57666d73b45c/1729543874659/Ecosystem_Michigan2024"
+  },
+  {
+    "id": "E14",
+    "level": "City",
+    "area": "Detroit",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716beb6dd4d57666d73b45c/1729543874659/Ecosystem_Michigan2024"
+  },
+  {
+    "id": "E15",
+    "level": "State",
+    "area": "New Jersey",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716bed2408957686e8003e3/1729543911707/Ecosystem_NewJersey2024"
+  },
+  {
+    "id": "E16",
+    "level": "State",
+    "area": "North Carolina",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716bef9d77927170edcb459/1729543941492/Ecosystem_NorthCarolina2024"
+  },
+  {
+    "id": "E17",
+    "level": "State",
+    "area": "New Mexico",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716bf17e552cf20099beb55/1729543972560/Ecosystem_NewMexico2024"
+  },
+  {
+    "id": "E18",
+    "level": "State",
+    "area": "Oklahoma",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716bf362227973fdb381205/1729544002419/Ecosystem_Oklahoma2024"
+  },
+  {
+    "id": "E19",
+    "level": "City",
+    "area": "Washington, D.C.",
+    "year": 2024,
+    "status": "Complete",
+    "client": "Democracy Fund",
+    "reportUrl": "https://static1.squarespace.com/static/612cf94ffbc47a4a3ec687af/t/6716bf52e7fd575a745bb10d/1729544029082/Ecosystem_WashingtonDC2024"
+  },
+  {
+    "id": "E21",
+    "level": "City",
+    "area": "Akron",
+    "year": 2023,
+    "status": "Complete",
+    "client": "Knight",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/Knight+Communities+Healthy+News+%26+Information+Ecosystems+2023+(1).pdf"
+  },
+  {
+    "id": "E22",
+    "level": "City",
+    "area": "Charlotte",
+    "year": 2023,
+    "status": "Complete",
+    "client": "Knight",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/Knight+Communities+Healthy+News+%26+Information+Ecosystems+2023+(1).pdf"
+  },
+  {
+    "id": "E23",
+    "level": "County",
+    "area": "Macon-Bibb",
+    "year": 2023,
+    "status": "Complete",
+    "client": "Knight",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/Knight+Communities+Healthy+News+%26+Information+Ecosystems+2023+(1).pdf"
+  },
+  {
+    "id": "E24",
+    "level": "County",
+    "area": "Miami-Dade",
+    "year": 2023,
+    "status": "Complete",
+    "client": "Knight",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/Knight+Communities+Healthy+News+%26+Information+Ecosystems+2023+(1).pdf"
+  },
+  {
+    "id": "E25",
+    "level": "City",
+    "area": "Philadelphia",
+    "year": 2023,
+    "status": "Complete",
+    "client": "Knight",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/Knight+Communities+Healthy+News+%26+Information+Ecosystems+2023+(1).pdf"
+  },
+  {
+    "id": "E26",
+    "level": "City",
+    "area": "San José",
+    "year": 2023,
+    "status": "Complete",
+    "client": "Knight",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/Knight+Communities+Healthy+News+%26+Information+Ecosystems+2023+(1).pdf"
+  },
+  {
+    "id": "E27",
+    "level": "City",
+    "area": "St. Paul",
+    "year": 2023,
+    "status": "Complete",
+    "client": "Knight",
+    "reportUrl": "https://s3.us-east-2.amazonaws.com/files.theimpactarchitects.com/Knight+Communities+Healthy+News+%26+Information+Ecosystems+2023+(1).pdf"
+  },
+  {
+    "id": "E28",
+    "level": "Region",
+    "area": "North Texas",
+    "year": 2026,
+    "status": "Complete",
+    "client": "Press Forward North Texas",
+    "reportUrl": null
+  },
+  {
+    "id": "E29",
+    "level": "Region",
+    "area": "Borderlands",
+    "year": 2025,
+    "status": "Complete",
+    "client": "MacArthur",
+    "reportUrl": null
+  },
+  {
+    "id": "E30",
+    "level": "Region",
+    "area": "Appalachia",
+    "year": 2026,
+    "status": "Complete",
+    "client": "MacArthur",
+    "reportUrl": null
+  },
+  {
+    "id": "E31",
+    "level": "Region",
+    "area": "The South",
+    "year": 2026,
+    "status": "Complete",
+    "client": "MacArthur",
+    "reportUrl": null
+  },
+  {
+    "id": "E32",
+    "level": "Region",
+    "area": "Chicagoland",
+    "year": 2026,
+    "status": "Complete",
+    "client": "MacArthur",
+    "reportUrl": null
+  }
+]
